@@ -1,0 +1,35 @@
+{
+    "que horas": { "api": "utilsAPI", "function": "get_time" },
+    "que horas são": { "api": "utilsAPI", "function": "get_time" },
+    "horas": { "api": "utilsAPI", "function": "get_time" },
+
+    "que dia": { "api": "utilsAPI", "function": "get_date" },
+    "que dia é hoje": { "api": "utilsAPI", "function": "get_date" },
+    "data de hoje": { "api": "utilsAPI", "function": "get_date" },
+
+    "tocar música": { "api": "youtubeAPI", "function": "tocar_musica" },
+    "tocar": { "api": "youtubeAPI", "function": "tocar_musica" },
+    "toca": { "api": "youtubeAPI", "function": "tocar_musica" },
+    "coloca música": { "api": "youtubeAPI", "function": "tocar_musica" },
+    "coloca": { "api": "youtubeAPI", "function": "tocar_musica" },
+    "quero ouvir": { "api": "youtubeAPI", "function": "tocar_musica" },
+    "escutar": { "api": "youtubeAPI", "function": "tocar_musica" },
+
+    "pausar": { "api": "youtubeAPI", "function": "pausar_musica" },
+    "pausar música": { "api": "youtubeAPI", "function": "pausar_musica" },
+    "continuar música": { "api": "youtubeAPI", "function": "pausar_musica" },
+
+    "parar música": { "api": "youtubeAPI", "function": "parar_musica" },
+    "parar": { "api": "youtubeAPI", "function": "parar_musica" },
+
+    "aumentar volume": { "api": "youtubeAPI", "function": "aumentar_volume" },
+    "mais volume": { "api": "youtubeAPI", "function": "aumentar_volume" },
+    "volume mais": { "api": "youtubeAPI", "function": "aumentar_volume" },
+
+    "diminuir volume": { "api": "youtubeAPI", "function": "diminuir_volume" },
+    "menos volume": { "api": "youtubeAPI", "function": "diminuir_volume" },
+    "volume menos": { "api": "youtubeAPI", "function": "diminuir_volume" },
+
+    "que música": { "api": "youtubeAPI", "function": "que_musica_toca" },
+    "que música está tocando": { "api": "youtubeAPI", "function": "que_musica_toca" }
+}
